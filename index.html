@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Souls Gym | Premium Fitness Center in Tema</title>
+    <meta name="description"
+        content="Transform Your Body at Good Souls Gym, Tema's premier fitness center near Avocado Avenue. Premium strength and cardio equipment.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="container header-container">
+            <div class="logo">Good Souls Gym</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#memberships">Memberships</a></li>
+                    <li><a href="#find-us">Find Us</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary msg-owner-btn">Message Owner</a>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>Transform Your Body at <br><span>Good Souls Gym, Tema</span></h1>
+                <p>Premium Fitness Center on Avocado Avenue catering to all your health goals.</p>
+                <a href="#contact" class="btn btn-large btn-glow">Join Now</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Services</h2>
+                    <p>Everything you need to reach your fitness goals</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass">
+                        <div class="icon-placeholder">💪</div>
+                        <h3>Weight Training</h3>
+                        <p>Complete selection of dumbbells, free weights, and modern resistance machines.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="icon-placeholder">🏃‍♂️</div>
+                        <h3>Cardio</h3>
+                        <p>State-of-the-art treadmills, ellipticals, and stationary bikes to boost your stamina.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="icon-placeholder">🎯</div>
+                        <h3>Personal Training</h3>
+                        <p>1-on-1 expert coaching tailored to your specific fitness objectives.</p>
+                    </div>
+                    <div class="service-card glass">
+                        <div class="icon-placeholder">🔥</div>
+                        <h3>Group Fitness</h3>
+                        <p>High-energy community workouts designed to burn fat and build muscle together.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memberships Section -->
+        <section id="memberships" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Membership Plans</h2>
+                    <p>Flexible options for everyone, from drop-ins to dedicated athletes.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card glass">
+                        <h3>Daily Pass</h3>
+                        <p class="price-desc">Perfect for drop-ins and travelers.</p>
+                        <a href="#contact" class="btn btn-outline plan-select-btn" data-plan="Daily Pass">Get Daily
+                            Pass</a>
+                    </div>
+                    <div class="pricing-card glass popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>Monthly Pass</h3>
+                        <p class="price-desc">Consistent training month by month.</p>
+                        <a href="#contact" class="btn btn-primary plan-select-btn" data-plan="Monthly Pass">Start
+                            Monthly Plan</a>
+                    </div>
+                    <div class="pricing-card glass">
+                        <h3>Annual Pass</h3>
+                        <p class="price-desc">Best value for committed gym-goers.</p>
+                        <a href="#contact" class="btn btn-outline plan-select-btn" data-plan="Annual Pass">Commit to
+                            Annual</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="section dark-bg">
+            <div class="container contact-container">
+                <div class="contact-text">
+                    <h2>Ready to Start? Send Us a Message!</h2>
+                    <p>Message our owner directly to join Good Souls Gym today. We'll get back to you as soon as
+                        possible.</p>
+                </div>
+                <div class="contact-form-wrapper glass">
+                    <form id="direct-contact-form" action="https://formsubmit.co/kwakutrigger43@gmail.com"
+                        method="POST">
+                        <input type="hidden" name="_subject" value="New Lead from Good Souls Gym Landing Page!">
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="Name" required placeholder="Kwame Osei">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="Phone" required placeholder="024 XXX XXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Interested In</label>
+                            <select id="interest" name="Interest">
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Daily Pass">Daily Pass</option>
+                                <option value="Monthly Pass">Monthly Pass</option>
+                                <option value="Annual Pass">Annual Pass</option>
+                                <option value="Personal Training">Personal Training</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional)</label>
+                            <textarea id="message" name="Message" rows="3"
+                                placeholder="I'd like to sign up..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message Directly</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Find Us Section -->
+        <section id="find-us" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Visit the Best Gym on Avocado Avenue, Tema</h2>
+                </div>
+                <div class="location-content glass">
+                    <div class="location-details">
+                        <h3>Good Souls Gym</h3>
+                        <p>📍 Avocado Avenue, Tema, Ghana</p>
+                        <p>📧 kwakutrigger43@gmail.com</p>
+                        <div class="hours">
+                            <strong>Hours of Operation:</strong>
+                            <p>Monday - Friday: 5:00 AM - 10:00 PM</p>
+                            <p>Saturday: 6:00 AM - 8:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                        <a href="https://maps.apple.com/?q=Good%20Souls%20Gym" target="_blank"
+                            class="btn btn-outline map-btn">Open in Apple Maps</a>
+                    </div>
+                    <div class="map-placeholder">
+                        <div class="map-mock"
+                            style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">
+                            🗺️
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Good Souls Gym</h3>
+                <p>Tema's Premier Fitness Center near Avocado Avenue.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-contact">
+                <p>Avocado Avenue, Tema</p>
+                <p>kwakutrigger43@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Good Souls Gym. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
